@@ -1,0 +1,20 @@
+{
+  "name": "novadesk-v4",
+  "version": "1.0.0",
+  "description": "Modern Windows 11 Dashboard built with Electron",
+  "main": "main.js",
+  "author": "Aarya Gupta",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron ."
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "electron-store": "^11.0.2",
+    "systeminformation": "^5.31.17"
+  },
+  "devDependencies": {
+    "electron": "^43.1.1"
+  }
+}

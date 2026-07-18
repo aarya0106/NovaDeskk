@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>NovaDesk v4</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+          href="css/sidebar.css">
+
+    <link rel="stylesheet"
+          href="css/widgets.css">
+
+    <link rel="stylesheet"
+          href="css/animations.css">
+
+</head>
+
+<body>
+
+<div class="background-blur"></div>
+
+<!-- ======================================
+        SIDEBAR
+======================================= -->
+
+<aside class="sidebar">
+
+    <div class="logo-area">
+
+        <button id="menuBtn">
+
+            ☰
+
+        </button>
+
+        <h2>NovaDesk</h2>
+
+    </div>
+
+    <nav>
+
+        <button class="nav-btn active">
+
+            <span>🏠</span>
+
+            <p>Dashboard</p>
+
+        </button>
+
+        <button class="nav-btn">
+
+            <span>💻</span>
+
+            <p>Applications</p>
+
+        </button>
+
+        <button class="nav-btn">
+
+            <span>📁</span>
+
+            <p>Explorer</p>
+
+        </button>
+
+        <button class="nav-btn">
+
+            <span>📊</span>
+
+            <p>System</p>
+
+        </button>
+
+        <button class="nav-btn">
+
+            <span>🌤</span>
+
+            <p>Weather</p>
+
+        </button>
+
+        <button class="nav-btn">
+
+            <span>📝</span>
+
+            <p>Notes</p>
+
+        </button>
+
+        <button class="nav-btn">
+
+            <span>✅</span>
+
+            <p>Tasks</p>
+
+        </button>
+
+        <button class="nav-btn">
+
+            <span>⚙</span>
+
+            <p>Settings</p>
+
+        </button>
+
+    </nav>
+
+</aside>
+
+<!-- ======================================
+        MAIN CONTENT
+======================================= -->
+
+<main class="main-content">
+
+<header class="top-bar">
+
+<input
+
+id="searchBox"
+
+type="text"
+
+placeholder="🔍 Search apps, folders, settings...">
+
+<div class="top-right">
+
+<div id="clock">
+
+<div class="time">
+
+00:00:00
+
+</div>
+
+<div class="date">
+
+Loading...
+
+</div>
+
+</div>
+
+<div class="profile">
+
+👤
+
+<span>Aarya</span>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ======================================
+        DASHBOARD
+======================================= -->
+
+    <section class="dashboard-grid"></section>
+
+        <!-- ==========================
+         SYSTEM MONITOR
+    ========================== -->
+
+    <div class="card system-card">
+
+        <h2>📊 System Monitor</h2>
+
+        <div class="system-stats">
+
+            <div class="stat-box">
+
+                <h3>CPU</h3>
+
+                <span id="cpu">0%</span>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h3>RAM</h3>
+
+                <span id="ram">0%</span>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h3>Battery</h3>
+
+                <span id="battery">N/A</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================
+         WEATHER
+    ========================== -->
+
+    <div class="card weather-card">
+
+        <h2>🌤 Weather</h2>
+
+        <div class="weather-top">
+
+            <img
+                id="weatherIcon"
+                src="assets/icons/cloud.png"
+                alt="Weather">
+
+            <div>
+
+                <h1 id="temperature">29°C</h1>
+
+                <h3 id="city">Mumbai</h3>
+
+                <p id="condition">
+                    Partly Cloudy
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="weather-info">
+
+            <div>
+
+                <span>Feels Like</span>
+
+                <strong id="feelsLike">
+                    31°C
+                </strong>
+
+            </div>
+
+            <div>
+
+                <span>Humidity</span>
+
+                <strong id="humidity">
+                    75%
+                </strong>
+
+            </div>
+
+            <div>
+
+                <span>Wind</span>
+
+                <strong id="wind">
+                    14 km/h
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================
+         QUICK APPS
+    ========================== -->
+
+    <div class="card apps-card">
+
+        <h2>🚀 Quick Launch</h2>
+
+        <div class="quick-apps">
+
+            <button id="vscodeBtn">
+
+                <span>💻</span>
+
+                <p>VS Code</p>
+
+            </button>
+
+            <button id="chromeBtn">
+
+                <span>🌐</span>
+
+                <p>Chrome</p>
+
+            </button>
+
+            <button id="explorerBtn">
+
+                <span>📁</span>
+
+                <p>Explorer</p>
+
+            </button>
+
+            <button id="terminalBtn">
+
+                <span>⌨️</span>
+
+                <p>Terminal</p>
+
+            </button>
+
+            <button id="chatgptBtn">
+
+                <span>🤖</span>
+
+                <p>ChatGPT</p>
+
+            </button>
+
+            <button id="githubBtn">
+
+                <span>🐙</span>
+
+                <p>GitHub</p>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================
+         NOTES
+    ========================== -->
+
+    <div class="card notes-card">
+
+        <h2>📝 Notes</h2>
+
+        <textarea
+            id="notes"
+            placeholder="Write your notes here..."></textarea>
+
+    </div>
+
+    <!-- ==========================
+         TASKS
+    ========================== -->
+
+    <div class="card tasks-card">
+
+        <h2>✅ Today's Tasks</h2>
+
+        <ul class="task-list">
+
+            <li>
+
+                <input type="checkbox">
+
+                Java Assignment
+
+            </li>
+
+            <li>
+
+                <input type="checkbox">
+
+                AI Project
+
+            </li>
+
+            <li>
+
+                <input type="checkbox">
+
+                Python Practice
+
+            </li>
+
+            <li>
+
+                <input type="checkbox">
+
+                Revise DSA
+
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- ==========================
+         CALENDAR
+    ========================== -->
+
+    <div class="card calendar-card">
+
+        <h2>📅 Calendar</h2>
+
+        <div id="calendar">
+
+            <h1 id="dayNumber">
+
+                18
+
+            </h1>
+
+            <h3 id="monthYear">
+
+                July 2026
+
+            </h3>
+
+        </div>
+
+    </div>
+
+        </section>
+
+</main>
+
+<!-- ======================================
+        JAVASCRIPT
+======================================= -->
+
+<script src="js/system.js"></script>
+<script src="js/calendar.js"></script>
+<script src="js/weather.js"></script>
+<script src="js/apps.js"></script>
+<script src="js/notes.js"></script>
+<script src="js/tasks.js"></script>
+<script src="js/renderer.js"></script>
+
+</body>
+
+</html>
